@@ -1,7 +1,8 @@
 # Welcome to the liferayplugins wiki!
 
 ## mailbox-sync-portlet
-objective is development of a liferay plugin portlet which syncs entries within mailbox into liferays calendar events
+objective is development of a liferay plugin portlet which syncs entries from external mailbox into liferays calendar events database
 ### Administration for mailbox config values, filters (e.g. vocabularies), sync-log 
+### ...
 
 
