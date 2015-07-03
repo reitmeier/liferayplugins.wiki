@@ -5,4 +5,5 @@ objective is development of a liferay plugin portlet which syncs entries from ex
 * Administration for mailbox config values
 * Administration for filters (e.g. vocabularies), 
 * Display of sync log 
+
 ## further plugins planned in future ....
