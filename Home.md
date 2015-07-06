@@ -1,10 +1,12 @@
 # Welcome to the liferayplugins wiki!
 
 ## Mailbox Sync Plugin
-Objective is development of a liferay plugin portlet which syncs entries from external mailbox into liferays calendar events database, 
+Objectives are
+development of a liferay plugin portlet which syncs entries from external mailbox into liferays calendar events database, 
 virus scanner integration e.g. ClamAV
-cluster support
+cluster support,
 contribution via Liferay Marketplace
+
 * Administration for mailbox config values
 * Administration for filters (e.g. vocabularies), 
 * Display of sync log 
