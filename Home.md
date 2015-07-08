@@ -15,7 +15,7 @@ Portlet functionalities:
  + the status has to be ACTIVE to be used for sync
  + one mailbox has to be referred
  + optionally a clamav server might be configured for checking attachments from within emails
- + the sender  has to be a member of the permissionUserGroup
+ +  in case permissionUserGroup is defined the sender  has to be a member of the group matching the email-address
  +  in case calendarId is defined and the email is of event mimetype the event is added to respective calendar
  +  in case documentFolder is defined the email includes attachments the document gets stored there
  +  in case webcontentFolder is defined the email message body is stored as webContent there
