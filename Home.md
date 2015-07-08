@@ -12,13 +12,15 @@ development of a liferay plugin portlet which syncs entries from external mailbo
 Portlet functionalities:
 * Administration for mailbox config values
 * Administration for Tasks (e.g. vocabularies)
+ + the status has to be ACTIVE to be used for sync
+ + one mailbox has to be referred
+ + optionally a clamav server might be configured for checking attachments from within emails
  + the sender  has to be a member of the permissionUserGroup
- +  in case the email is of event mimetype the calendarId is used to add the event
- +  in case the email includes attachments the documentFolder is used to store the documents
- +  in case the email includes a messagebody the webcontnetFolder is used to store a webContent
- +  the subject optionally includes a category from a vocabulary (#category#Title)
+ +  in case calendarId is defined and the email is of event mimetype the event is added to respective calendar
+ +  in case documentFolder is defined the email includes attachments the document gets stored there
+ +  in case webcontentFolder is defined the email message body is stored as webContent there
+ +  in case vocabulary is defined the subject might optionally include a category (#category#Title...) the assets are tagged with
  +  webContent and documents are linked as related assets
- +  webContent and documents become tagged with the category
 * Display of sync log history 
 
 ## further plugins planned in future ....
