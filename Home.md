@@ -12,7 +12,7 @@ development of a liferay plugin portlet which syncs entries from external mailbo
 Portlet functionalities:
 * Administration for mailbox config values
 * Administration for Tasks (e.g. vocabularies)
-** the sender  has to be a member of the permissionUserGroup
+## the sender  has to be a member of the permissionUserGroup
 ** in case the email is of event mimetype the calendarId is used to add the event
 ** in case the email includes attachments the documentFolder is used to store the documents
 ** in case the email includes a messagebody the webcontnetFolder is used to store a webContent
